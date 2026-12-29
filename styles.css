@@ -1144,3 +1144,25 @@ ul {
   text-wrap: balance;
 }
 
+/* Watercolor icons */
+.event-icon {
+  width: 64px;
+  height: 64px;
+}
+
+.info-icon {
+  width: 50px;
+  height: 50px;
+}
+
+@media (max-width: 420px) {
+  .event-icon {
+    width: 54px;
+    height: 54px;
+  }
+
+  .info-icon {
+    width: 44px;
+    height: 44px;
+  }
+}
